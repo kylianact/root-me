@@ -187,6 +187,6 @@
 
 <div align="center">
 
-<sub>🔄 Mis à jour automatiquement via GitHub Actions et l'API Root-Me — dernière mise à jour le 01/01/2027.</sub>
+<sub>🔄 Mis à jour automatiquement via GitHub Actions et l'API Root-Me — dernière mise à jour le 02/01/2027.</sub>
 
 </div>
